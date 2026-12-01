@@ -7,3 +7,5 @@
 /docs/rules/**
 !/docs/rules/**/
 !/docs/rules/**/*.md
+
+!/README.md
