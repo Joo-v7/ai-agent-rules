@@ -1,0 +1,9 @@
+/*
+!/.gitignore
+!/AGENTS.md
+!/docs/
+/docs/*
+!/docs/rules/
+/docs/rules/**
+!/docs/rules/**/
+!/docs/rules/**/*.md
